@@ -19,13 +19,13 @@
 
 ---
 
-## 📌 Sobre o Projeto
+## Sobre o Projeto
 
 A **Pomodoro API** é uma API REST para criar, listar, filtrar, atualizar e remover as tarefas que o usuário vai executar durante os ciclos de foco da Técnica Pomodoro.
 
-Projeto desenvolvido durante meus estudos de Back-End com Java e Spring Boot na Alura, com foco em boas práticas de API REST: DTOs, validação de entrada, tratamento global de erros, status HTTP corretos e documentação com Swagger.
+Destaques de implementação: DTOs, validação de entrada, tratamento global de erros, status HTTP corretos e documentação com Swagger.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **CRUD de tarefas**: criar, listar, buscar por id, atualizar e remover
 - **Filtro por status** de conclusão (`?completed=true|false`)
@@ -35,7 +35,7 @@ Projeto desenvolvido durante meus estudos de Back-End com Java e Spring Boot na 
 - **Documentação interativa** com Swagger / OpenAPI
 - **Docker Compose** sobe o banco e a API com um comando
 
-## 🛠️ Tecnologias & Ferramentas
+## Tecnologias & Ferramentas
 
 | Tecnologia | Descrição |
 | --- | --- |
@@ -46,7 +46,7 @@ Projeto desenvolvido durante meus estudos de Back-End com Java e Spring Boot na 
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="20" /> **Docker / Compose** | Containers da API e do banco |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" width="20" /> **Maven** | Build e dependências (via Maven Wrapper) |
 
-## 🚀 Como rodar
+## Como rodar
 
 ### Opção 1: Docker (recomendado)
 
@@ -109,7 +109,7 @@ Veja [`.env.example`](./.env.example).
 
 > O teste atual sobe o contexto completo do Spring, por isso **precisa do banco rodando**. Para gerar o jar sem o banco, use `./mvnw package -DskipTests`.
 
-## 📚 Endpoints
+## Endpoints
 
 A documentação completa e testável está no **Swagger** (`/swagger-ui.html`). Resumo:
 
@@ -143,7 +143,7 @@ O título é obrigatório e deve ter entre 3 e 100 caracteres:
 { "errors": { "title": "O título deve ter entre 3 e 100 caracteres" } }
 ```
 
-## 📁 Estrutura de Pastas
+## Estrutura de Pastas
 
 ```
 pomodoro-api/
@@ -165,9 +165,9 @@ pomodoro-api/
 └── pom.xml
 ```
 
-## 👤 Autor
+## Autor
 
-Feito por **Fredson Gomes**.
+Feito por **Fredson Gomes**, a partir da formação de Java e Spring Boot da [Alura](https://www.alura.com.br/).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fredson-gomes-a8082a338/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fredsongomes)
